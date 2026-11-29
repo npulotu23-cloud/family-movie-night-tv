@@ -362,63 +362,6 @@
   },
   {
    "age": "CSM 6+",
-   "glow": "rgba(80,200,140,.35)",
-   "id": "the-bad-guys-2022",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "A gang of animal criminals pretends to go good, then starts to wonder if they actually could.",
-   "poster": "posters/the-bad-guys-2022.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 100,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Rent $3.99. Buy $14.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "The Bad Guys",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81513703"
-    }
-   ],
-   "year": 2022
-  },
-  {
-   "age": "CSM 6+",
    "glow": "rgba(230,60,50,.35)",
    "id": "paddington-2",
    "lg": {
@@ -508,6 +451,7 @@
     }
    ],
    "runtime": 87,
+   "stars": 4,
    "stream": [
     {
      "d": "Included with Prime Video.",
@@ -540,7 +484,67 @@
      "url": "https://tubitv.com/movies/689532"
     }
    ],
+   "watched": true,
    "year": 2005
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(80,200,140,.35)",
+   "id": "the-bad-guys-2022",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A gang of animal criminals pretends to go good, then starts to wonder if they actually could.",
+   "poster": "posters/the-bad-guys-2022.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stars": 5,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $14.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Bad Guys",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81513703"
+    }
+   ],
+   "watched": true,
+   "year": 2022
   },
   {
    "age": "CSM 7+",
@@ -929,5 +933,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-11-25T21:03:18Z"
+ "updated": "2026-11-29T02:08:12Z"
 }
