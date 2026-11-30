@@ -1,6 +1,521 @@
 {
  "movies": [
   {
+   "age": "CSM 7+",
+   "glow": "rgba(255,110,90,.35)",
+   "id": "big-hero-6",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A teen robotics prodigy and his inflatable health-care robot team up with friends to catch a masked villain.",
+   "poster": "posters/big-hero-6.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 102,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Big Hero 6",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-c29f81d8-8c51-4fe7-bb0c-13f099ad3e90"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6ea9f78d-fe7b-a79e-94c2-c9f748f28c7f"
+    }
+   ],
+   "year": 2014
+  },
+  {
+   "age": "CSM 5+",
+   "glow": "rgba(255,190,60,.35)",
+   "id": "toy-story-2",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Woody is toy-napped by a collector and must choose between a museum and his friends.",
+   "poster": "posters/toy-story-2.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 92,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Toy Story 2",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/55bb8618-baac-449e-9f63-f402f41371a2"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9aa9f7c0-28a3-ac53-8daf-b424921de1ad"
+    }
+   ],
+   "year": 1999
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(90,170,210,.35)",
+   "id": "how-to-train-your-dragon",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A Viking teen befriends the wounded dragon he was supposed to kill and changes how his village sees dragons.",
+   "poster": "posters/how-to-train-your-dragon.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 98,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy from $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "How to Train Your Dragon",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/83077834"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5c8e414d-7658-4c42-8b3f-a4d09477d097"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(230,170,60,.35)",
+   "id": "ratatouille",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A rat with a gift for cooking teams up with a clumsy kitchen boy in a Paris restaurant.",
+   "poster": "posters/ratatouille.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 111,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Ratatouille",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-ab7c4e29-04f1-46dd-931a-d43be1ce0f8c"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.50b83f8e-d205-5090-6ae3-2db1bf13ed5a"
+    }
+   ],
+   "year": 2007
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(255,90,50,.35)",
+   "id": "the-incredibles",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A retired superhero family is pulled back into action when a villain targets them.",
+   "poster": "posters/the-incredibles.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 115,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Incredibles",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-850b6e92-07ea-4211-b3c3-cbbf1de045fa"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d2baef47-30e0-7138-13e3-8d21da121a28"
+    }
+   ],
+   "year": 2004
+  },
+  {
+   "age": "CSM 5+",
+   "glow": "rgba(80,150,255,.35)",
+   "id": "toy-story",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A cowboy doll's place in a boy's room is threatened when a new space ranger toy arrives.",
+   "poster": "posters/toy-story.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 81,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Toy Story",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-f6174ebf-cb92-453c-a52b-62bb3576e402"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.86a9f71e-0ee3-bc34-a3db-6b9346935ae4"
+    }
+   ],
+   "year": 1995
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(240,120,40,.35)",
+   "id": "coco",
+   "lg": {
+    "state": "note",
+    "text": "Common Sense Media says co-director \"Adrian Molina is Mexican American and openly gay\"; that is about the filmmaker, not the story. The Plugged In review mentions no gay content."
+   },
+   "line": "A boy who dreams of being a musician is swept into the Land of the Dead on Day of the Dead.",
+   "poster": "posters/coco.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 105,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Coco",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-d09c7902-b282-49c8-a51a-fad7e2786225"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.56b8356b-4efb-83ff-d498-86bc3d616491"
+    }
+   ],
+   "year": 2017
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(80,150,230,.35)",
+   "id": "zootopia",
+   "lg": {
+    "state": "found",
+    "text": "Plugged In says: \"Co-director Byron Howard confirmed that Judy's antelope neighbors, Bucky and Pronk, are a gay couple—though we don't see much of them in the film, and nothing in their dialogue would suggest their romantic ties.\" Common Sense Media doesn't mention any."
+   },
+   "line": "A rookie bunny cop teams up with a sly fox to solve a missing-animals case in a city of talking animals.",
+   "poster": "posters/zootopia.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 108,
+   "stream": [
+    {
+     "d": "Included with Disney+.",
+     "how": "inc",
+     "svc": "Disney+"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Zootopia",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "disney",
+     "name": "Disney+",
+     "url": "https://www.disneyplus.com/browse/entity-ee6e9e33-4b25-443f-8431-9c6eeeca0dc2"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.38b841d3-5716-b815-e8ad-f8d6f938a512"
+    }
+   ],
+   "year": 2016
+  },
+  {
    "age": "CSM 6+",
    "glow": "rgba(240,170,40,.35)",
    "id": "encanto",
@@ -933,5 +1448,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-11-29T02:08:12Z"
+ "updated": "2026-11-30T02:07:56Z"
 }
