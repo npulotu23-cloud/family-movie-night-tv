@@ -1,6 +1,548 @@
 {
  "movies": [
   {
+   "age": "CSM 6+",
+   "glow": "rgba(250,200,60,.35)",
+   "id": "despicable-me",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A grumpy would-be supervillain plans to steal the moon, until three orphan girls change his plans.",
+   "poster": "posters/despicable-me.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Rent $3.99. Buy from $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Despicable Me",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(200,90,70,.35)",
+   "id": "kubo-and-the-two-strings",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A boy with a magic shamisen sets off with a monkey and a beetle to find his father's armor and face his family's enemies.",
+   "poster": "posters/kubo-and-the-two-strings.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 101,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Rent $2.99. Buy from $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Kubo and the Two Strings",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/18a46240-bc7f-4266-b45e-17f26ae305a7"
+    },
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/740ab18a-4b8b-4848-8a57-00a43c62fdd4"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
+    }
+   ],
+   "year": 2016
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(240,120,90,.35)",
+   "id": "kung-fu-panda-3",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Po reunites with his long-lost panda father and must train a village of pandas to stop a spirit-stealing bull villain.",
+   "poster": "posters/kung-fu-panda-3.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Kung Fu Panda 3",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47"
+    }
+   ],
+   "year": 2016
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(40,110,230,.35)",
+   "id": "sonic-the-hedgehog-2",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Sonic and his new friend Tails race to stop Dr. Robotnik and Knuckles from getting a powerful emerald.",
+   "poster": "posters/sonic-the-hedgehog-2.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 122,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon"
+    }
+   ],
+   "title": "Sonic the Hedgehog 2",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81511780"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80b2bdfa-f5f3-4988-9834-96a6598db014"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80b2bdfa-f5f3-4988-9834-96a6598db014"
+    }
+   ],
+   "year": 2022
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(60,140,230,.35)",
+   "id": "transformers-one",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Before they were Optimus Prime and Megatron, two robot friends on Cybertron uncover a secret that turns them into enemies.",
+   "poster": "posters/transformers-one.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 104,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon"
+    }
+   ],
+   "title": "Transformers One",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81783924"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(240,120,60,.35)",
+   "id": "kung-fu-panda-4",
+   "lg": {
+    "state": "note",
+    "text": "Plugged In: \"Po's two fathers play an important role in this film... the two don't appear to be a couple: One is Po's adoptive father, the other his biological father.\" A fish also quips \"Goose dads, panda dads, I guess it takes all kinds.\" No gay characters are reported."
+   },
+   "line": "Po must choose a successor as Dragon Warrior while a shape-shifting sorceress tries to steal the powers of past kung fu masters.",
+   "poster": "posters/kung-fu-panda-4.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 94,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $14.99.",
+     "how": "rent",
+     "svc": "Amazon"
+    }
+   ],
+   "title": "Kung Fu Panda 4",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(250,200,60,.35)",
+   "id": "despicable-me-4",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Gru's family goes into hiding from a vengeful old enemy, and Gru meets his new baby son and a squad of super-powered Minions.",
+   "poster": "posters/despicable-me-4.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon"
+    }
+   ],
+   "title": "Despicable Me 4",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.af991753-e4cf-4d28-880d-dfca3d1e8d24"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.af991753-e4cf-4d28-880d-dfca3d1e8d24"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(70,150,190,.35)",
+   "id": "how-to-train-your-dragon-2025",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A Viking teen who can't bring himself to kill a dragon befriends one, and the two change how their island sees dragons.",
+   "poster": "posters/how-to-train-your-dragon-2025.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 125,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon"
+    }
+   ],
+   "title": "How to Train Your Dragon",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/83077834"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon (rent)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2ffbd613-e254-4c77-8a15-be195ae66242"
+    }
+   ],
+   "year": 2025
+  },
+  {
    "age": "CSM 5+",
    "glow": "rgba(255,190,60,.35)",
    "id": "toy-story-2",
@@ -1009,5 +1551,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-11-30T04:53:52Z"
+ "updated": "2026-11-30T21:07:51Z"
 }
