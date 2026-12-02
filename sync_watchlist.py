@@ -19,7 +19,7 @@ import json
 import os
 import sys
 
-KEEP = ("title", "year", "rating", "age", "runtime", "line", "glow", "lg", "stream", "above", "stars")
+KEEP = ("title", "year", "rating", "age", "type", "runtime", "seasons", "line", "glow", "lg", "stream", "above", "stars", "watching")
 
 
 def load_docs(folder):
