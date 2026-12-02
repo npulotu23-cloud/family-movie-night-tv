@@ -1,6 +1,70 @@
 {
  "movies": [
   {
+   "age": "CSM 7+",
+   "glow": "rgba(110,90,225,.35)",
+   "id": "the-super-mario-galaxy-movie",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A bright Mario sequel where the heroes rescue Princess Rosalina from Bowser Jr., with lots of cartoon action and a few scary creatures.",
+   "poster": "posters/the-super-mario-galaxy-movie.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 98,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $5.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Super Mario Galaxy Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82647444"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aba48057-3e47-49fe-88ed-eedfefaab8d0"
+    }
+   ],
+   "year": 2026
+  },
+  {
    "age": "CSM 6+",
    "glow": "rgba(230,150,60,.35)",
    "id": "kung-fu-panda",
@@ -954,115 +1018,6 @@
    "year": 2010
   },
   {
-   "age": "CSM 8+",
-   "glow": "rgba(240,120,40,.35)",
-   "id": "puss-in-boots-the-last-wish",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "Down to his last life, Puss in Boots races to find a wishing star while a fearsome wolf hunts him.",
-   "poster": "posters/puss-in-boots-the-last-wish.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 2,
-     "w": "Some"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 100,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Rent $3.99. Buy $7.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Puss in Boots: The Last Wish",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81555726"
-    }
-   ],
-   "year": 2022
-  },
-  {
-   "age": "CSM 7+",
-   "glow": "rgba(240,150,50,.35)",
-   "id": "chicken-run-dawn-of-the-nugget",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "Ginger and Rocky's daughter sneaks into a sinister nugget factory, and the flock has to break in to get her out.",
-   "poster": "posters/chicken-run-dawn-of-the-nugget.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 101,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    }
-   ],
-   "title": "Chicken Run: Dawn of the Nugget",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81223025"
-    }
-   ],
-   "year": 2023
-  },
-  {
    "age": "CSM 6+",
    "glow": "rgba(60,170,120,.35)",
    "id": "paddington-in-peru",
@@ -1238,6 +1193,120 @@
     }
    ],
    "year": 2017
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(240,150,50,.35)",
+   "id": "chicken-run-dawn-of-the-nugget",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Ginger and Rocky's daughter sneaks into a sinister nugget factory, and the flock has to break in to get her out.",
+   "poster": "posters/chicken-run-dawn-of-the-nugget.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 101,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Chicken Run: Dawn of the Nugget",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81223025"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2023
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(240,120,40,.35)",
+   "id": "puss-in-boots-the-last-wish",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Down to his last life, Puss in Boots races to find a wishing star while a fearsome wolf hunts him.",
+   "poster": "posters/puss-in-boots-the-last-wish.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stars": 4,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Puss in Boots: The Last Wish",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81555726"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2022
   },
   {
    "age": "CSM 6+",
@@ -1828,5 +1897,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-02T02:07:06Z"
+ "updated": "2026-12-02T21:07:57Z"
 }
