@@ -2,14 +2,286 @@
  "movies": [
   {
    "age": "CSM 7+",
-   "glow": "rgba(110,90,225,.35)",
-   "id": "the-super-mario-galaxy-movie",
+   "glow": "rgba(220,40,50,.35)",
+   "id": "carmen-sandiego-2019",
    "lg": {
     "state": "none",
     "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
    },
-   "line": "A bright Mario sequel where the heroes rescue Princess Rosalina from Bowser Jr., with lots of cartoon action and a few scary creatures.",
-   "poster": "posters/the-super-mario-galaxy-movie.jpg",
+   "line": "A Robin Hood-style globe-trotting thief foils a criminal group, with lots of cartoon action and geography woven in.",
+   "poster": "posters/carmen-sandiego-2019.jpg",
+   "rating": "TV-Y7",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "seasons": 4,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Carmen Sandiego",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80167821"
+    }
+   ],
+   "year": 2019
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(60,170,90,.35)",
+   "id": "tales-of-the-teenage-mutant-ninja-turtles",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "The Turtles fight robots and villains in comic-book-style stories picking up after the Mutant Mayhem movie.",
+   "poster": "posters/tales-of-the-teenage-mutant-ninja-turtles.jpg",
+   "rating": "TV-Y7",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "seasons": 2,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Buy $26.98.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Tales of the Teenage Mutant Ninja Turtles",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81936702"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.84560c66-da6b-4b87-9222-26fb10a5d565"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c876931f-7860-431d-85e5-3cb0792cf943"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(60,150,200,.35)",
+   "id": "spirited-away",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A ten-year-old girl works in a spirit-world bathhouse to save her parents, who have been turned into pigs; it has many strange and spooky creatures.",
+   "poster": "posters/spirited-away.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 125,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Rent $3.99. Buy $11.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Spirited Away",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bcb73748-c729-f638-60b7-8f7279b92698"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bcb73748-c729-f638-60b7-8f7279b92698"
+    }
+   ],
+   "year": 2001
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(120,90,200,.35)",
+   "id": "monsters-vs-aliens",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A bride who grows 50 feet tall teams up with a band of captive monsters to stop an alien robot invasion in this action-packed cartoon.",
+   "poster": "posters/monsters-vs-aliens.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 94,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Subscription.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Monsters vs. Aliens",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b0b0a9db-e6a0-e87e-4309-f2783baaf19a"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/monsters-vs.-aliens/6cd333fb-1f4a-311c-b0fe-0c43fb9ef4c1"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b0b0a9db-e6a0-e87e-4309-f2783baaf19a"
+    }
+   ],
+   "year": 2009
+  },
+  {
+   "age": "CSM 5+",
+   "glow": "rgba(255,140,190,.35)",
+   "id": "hop",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A slacker bunny who wants to be a drummer runs off to Hollywood instead of taking over as the Easter Bunny.",
+   "poster": "posters/hop.jpg",
    "rating": "PG",
    "rows": [
     {
@@ -25,7 +297,76 @@
     {
      "k": "Clothing & nudity",
      "l": 0,
-     "w": "None"
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "Cinemax Amazon Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Hop",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.48a9f7ad-c807-de8a-e731-d98bb0ad3aff"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.48a9f7ad-c807-de8a-e731-d98bb0ad3aff"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(230,140,40,.35)",
+   "id": "the-croods",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A cave family led by an overprotective dad leaves its cave and goes on a perilous adventure with a young inventor named Guy.",
+   "poster": "posters/the-croods.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
     },
     {
      "k": "Violence, alcohol & more",
@@ -41,28 +382,294 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $5.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
-   "title": "The Super Mario Galaxy Movie",
+   "title": "The Croods",
    "type": "movie",
    "watch": [
     {
      "how": "inc",
      "key": "netflix",
      "name": "Netflix",
-     "url": "https://www.netflix.com/title/82647444"
+     "url": "https://www.netflix.com/title/70143241"
     },
     {
      "how": "rent",
      "key": "amazon-rent",
      "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aba48057-3e47-49fe-88ed-eedfefaab8d0"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
     }
    ],
-   "year": 2026
+   "year": 2013
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(80,150,255,.35)",
+   "id": "the-secret-life-of-pets",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Two quarrelling dogs get lost in New York City and have to get home with help from their pet friends.",
+   "poster": "posters/the-secret-life-of-pets.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 90,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Secret Life of Pets",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1ef5f07b-2fc1-48c8-9335-5e03318dd729"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.24aacbc7-bd14-7681-682d-9a198d21e844"
+    }
+   ],
+   "year": 2016
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(70,130,220,.35)",
+   "id": "the-boss-baby",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A jealous 7-year-old learns his new baby brother is a secret business executive, in a silly comedy heavy on toilet humor and cartoon chases.",
+   "poster": "posters/the-boss-baby.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 97,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Boss Baby",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.06b0a9c9-a247-4a3e-82ed-e3263ade9162"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.06b0a9c9-a247-4a3e-82ed-e3263ade9162"
+    }
+   ],
+   "year": 2017
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(40,110,255,.35)",
+   "id": "sonic-the-hedgehog",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A speedy blue alien hedgehog teams up with a small-town cop to escape a scheming government scientist.",
+   "poster": "posters/sonic-the-hedgehog.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Sonic the Hedgehog",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eb51c867-a918-4a84-8e83-cdc53ab7e75d"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eb51c867-a918-4a84-8e83-cdc53ab7e75d"
+    }
+   ],
+   "year": 2020
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(40,115,235,.35)",
+   "id": "sonic-the-hedgehog-3",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Sonic and his friends face the angry hedgehog Shadow in a fast, loud action sequel with some real peril and a few mild swear words.",
+   "poster": "posters/sonic-the-hedgehog-3.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 110,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "MGM+ Amazon Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Sonic the Hedgehog 3",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3bbdfc33-385a-440b-9901-75bc162192e6"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3bbdfc33-385a-440b-9901-75bc162192e6"
+    }
+   ],
+   "year": 2024
   },
   {
    "age": "CSM 6+",
@@ -100,12 +707,7 @@
    "runtime": 92,
    "stream": [
     {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
-    },
-    {
-     "d": "Included with Peacock (not one of your services).",
+     "d": "Subscription.",
      "how": "sub",
      "svc": "Peacock"
     },
@@ -117,12 +719,6 @@
    ],
    "title": "Kung Fu Panda",
    "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d0b0a846-c40e-4fdf-74ba-be366aa7b5fb"
-    },
     {
      "how": "sub",
      "key": "peacock",
@@ -379,7 +975,17 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $3.99. Buy from $4.99.",
+     "d": "Subscription.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "Cinemax Amazon Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -390,12 +996,18 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/despicable-me/7d9bb702-0fae-3bcb-a52a-50ef623e7251"
     },
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30"
     }
    ],
@@ -447,7 +1059,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $2.99. Buy from $7.99.",
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Rent $2.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -464,12 +1081,18 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/740ab18a-4b8b-4848-8a57-00a43c62fdd4"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100010429"
     },
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
     }
    ],
@@ -511,9 +1134,9 @@
    "runtime": 95,
    "stream": [
     {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
+     "d": "Subscription.",
+     "how": "sub",
+     "svc": "Peacock"
     },
     {
      "d": "Rent $3.99. Buy $4.99.",
@@ -524,10 +1147,10 @@
    "title": "Kung Fu Panda 3",
    "watch": [
     {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.deb0a816-b022-8b17-40cf-b862b7952e47"
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/kung-fu-panda-3/709f285b-714c-3b45-beed-f005a2ab4920"
     },
     {
      "how": "rent",
@@ -586,7 +1209,7 @@
     {
      "d": "Rent $3.99. Buy $4.99.",
      "how": "rent",
-     "svc": "Amazon"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Sonic the Hedgehog 2",
@@ -606,7 +1229,7 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80b2bdfa-f5f3-4988-9834-96a6598db014"
     }
    ],
@@ -658,14 +1281,14 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Included: Paramount+ channel in your Prime Video.",
-     "how": "inc",
-     "svc": "Paramount+ on Prime Video"
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "MGM+ Amazon Channel"
     },
     {
      "d": "Rent $3.99. Buy $4.99.",
      "how": "rent",
-     "svc": "Amazon"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Transformers One",
@@ -685,71 +1308,8 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
-    }
-   ],
-   "year": 2024
-  },
-  {
-   "age": "CSM 6+",
-   "glow": "rgba(240,120,60,.35)",
-   "id": "kung-fu-panda-4",
-   "lg": {
-    "state": "note",
-    "text": "Plugged In: \"Po's two fathers play an important role in this film... the two don't appear to be a couple: One is Po's adoptive father, the other his biological father.\" A fish also quips \"Goose dads, panda dads, I guess it takes all kinds.\" No gay characters are reported."
-   },
-   "line": "Po must choose a successor as Dragon Warrior while a shape-shifting sorceress tries to steal the powers of past kung fu masters.",
-   "poster": "posters/kung-fu-panda-4.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 94,
-   "stream": [
-    {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
-    },
-    {
-     "d": "Rent $3.99. Buy $14.99.",
-     "how": "rent",
-     "svc": "Amazon"
-    }
-   ],
-   "title": "Kung Fu Panda 4",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon (rent)",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
     }
    ],
    "year": 2024
@@ -797,7 +1357,7 @@
     {
      "d": "Rent $3.99. Buy $7.99.",
      "how": "rent",
-     "svc": "Amazon"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Despicable Me 4",
@@ -811,7 +1371,7 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.af991753-e4cf-4d28-880d-dfca3d1e8d24"
     }
    ],
@@ -858,9 +1418,9 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy $7.99.",
      "how": "rent",
-     "svc": "Amazon"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "How to Train Your Dragon",
@@ -874,7 +1434,7 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2ffbd613-e254-4c77-8a15-be195ae66242"
     }
    ],
@@ -921,7 +1481,7 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy from $9.99.",
+     "d": "Rent $3.99. Buy $9.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -937,7 +1497,7 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9aa9f7c0-28a3-ac53-8daf-b424921de1ad"
     }
    ],
@@ -989,7 +1549,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy from $7.99.",
+     "d": "Subscription.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1009,9 +1574,15 @@
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5c8e414d-7658-4c42-8b3f-a4d09477d097"
     },
     {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/how-to-train-your-dragon-3d/a0fcb492-e8b6-3877-84b2-0e5798efc595"
+    },
+    {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon (rent)",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.76a9f6df-ba74-693c-4b43-07067f71094d"
     }
    ],
@@ -1074,7 +1645,7 @@
     {
      "how": "rent",
      "key": "amazon-rent",
-     "name": "Amazon Video",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9020ca02-cec3-4866-bfc9-a5c2e7a0dec7"
     }
    ],
@@ -1121,7 +1692,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $5.99. Buy from $7.99.",
+     "d": "Rent $4.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1132,6 +1703,12 @@
      "how": "inc",
      "key": "prime",
      "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aea9f7a1-caed-3515-b192-1e1542652f22"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aea9f7a1-caed-3515-b192-1e1542652f22"
     }
    ],
@@ -1178,7 +1755,7 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $5.99. Buy from $7.99.",
+     "d": "Rent $5.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1189,10 +1766,146 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/2f105508-af55-40fa-a2ce-59b021ce19bf"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4c691b6e-f209-46d5-b5b1-c9801a4c3905"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4c691b6e-f209-46d5-b5b1-c9801a4c3905"
     }
    ],
    "year": 2017
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(110,90,225,.35)",
+   "id": "the-super-mario-galaxy-movie",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A bright Mario sequel where the heroes rescue Princess Rosalina from Bowser Jr., with lots of cartoon action and a few scary creatures.",
+   "poster": "posters/the-super-mario-galaxy-movie.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 98,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $5.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Super Mario Galaxy Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82647444"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aba48057-3e47-49fe-88ed-eedfefaab8d0"
+    }
+   ],
+   "watched": true,
+   "year": 2026
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(240,120,60,.35)",
+   "id": "kung-fu-panda-4",
+   "lg": {
+    "state": "note",
+    "text": "Plugged In: \"Po's two fathers play an important role in this film... the two don't appear to be a couple: One is Po's adoptive father, the other his biological father.\" A fish also quips \"Goose dads, panda dads, I guess it takes all kinds.\" No gay characters are reported."
+   },
+   "line": "Po must choose a successor as Dragon Warrior while a shape-shifting sorceress tries to steal the powers of past kung fu masters.",
+   "poster": "posters/kung-fu-panda-4.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 94,
+   "stars": 5,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $14.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Kung Fu Panda 4",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3e057750-acf9-422d-8278-2919e7025d01"
+    }
+   ],
+   "watched": true,
+   "year": 2024
   },
   {
    "age": "CSM 7+",
@@ -1897,5 +2610,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-02T21:07:57Z"
+ "updated": "2026-12-04T16:12:12Z"
 }
