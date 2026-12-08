@@ -39,6 +39,11 @@
      "d": "Included with Netflix.",
      "how": "inc",
      "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
     }
    ],
    "title": "Carmen Sandiego",
@@ -49,6 +54,12 @@
      "key": "netflix",
      "name": "Netflix",
      "url": "https://www.netflix.com/title/80167821"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
     }
    ],
    "year": 2019
@@ -441,17 +452,17 @@
    "runtime": 90,
    "stream": [
     {
+     "d": "Free with ads on Tubi.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Free with ads.",
-     "how": "free",
-     "svc": "The Roku Channel"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -459,6 +470,12 @@
    "title": "The Secret Life of Pets",
    "type": "movie",
    "watch": [
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100002907"
+    },
     {
      "how": "inc",
      "key": "prime",
@@ -1049,22 +1066,17 @@
    "runtime": 101,
    "stream": [
     {
-     "d": "Included with Hulu.",
-     "how": "inc",
-     "svc": "Hulu"
-    },
-    {
      "d": "Included with HBO Max.",
      "how": "inc",
      "svc": "HBO Max"
     },
     {
-     "d": "Free with ads.",
+     "d": "Free with ads on Tubi.",
      "how": "free",
      "svc": "Tubi"
     },
     {
-     "d": "Rent $2.99. Buy $7.99.",
+     "d": "Rent $2.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1073,15 +1085,9 @@
    "watch": [
     {
      "how": "inc",
-     "key": "hulu",
-     "name": "Hulu",
-     "url": "https://www.hulu.com/watch/18a46240-bc7f-4266-b45e-17f26ae305a7"
-    },
-    {
-     "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
+     "url": "https://play.hbomax.com/show/740ab18a-4b8b-4848-8a57-00a43c62fdd4?utm_source=universal_search"
     },
     {
      "how": "free",
@@ -1539,34 +1545,23 @@
    "runtime": 98,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Subscription.",
+     "d": "Included with a Peacock subscription (not one of your services).",
      "how": "sub",
      "svc": "Peacock"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "How to Train Your Dragon",
    "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/83077834"
-    },
     {
      "how": "inc",
      "key": "prime",
@@ -2610,5 +2605,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-04T16:12:12Z"
+ "updated": "2026-12-08T16:08:46Z"
 }
