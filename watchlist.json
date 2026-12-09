@@ -1,6 +1,596 @@
 {
  "movies": [
   {
+   "age": "CSM 8+",
+   "glow": "rgba(200,40,60,.35)",
+   "id": "snow-white-2025",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Snow White flees her jealous Evil Queen stepmother, finds seven dwarfs and a band of bandits, and rallies her kingdom to stand up for fairness.",
+   "poster": "posters/snow-white-2025.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 109,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Plex"
+    },
+    {
+     "d": "Rent $1.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Snow White",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100048371"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
+    }
+   ],
+   "year": 2025
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(69,128,235,.35)",
+   "id": "the-pout-pout-fish",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "A grumpy fish and his new friends try to rescue a baby whale.",
+   "poster": "posters/the-pout-pout-fish.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 91,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $2.99. Buy $6.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Pout-Pout Fish",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6f615a9c-7264-41a2-a1e9-f199c00c02e9"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6f615a9c-7264-41a2-a1e9-f199c00c02e9"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "Not rated by CSM",
+   "glow": "rgba(113,194,234,.35)",
+   "id": "animal-farm-2025",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Plugged In review doesn't mention any."
+   },
+   "line": "Farm animals rebel against their owner, then watch the pigs in charge turn into rulers of their own.",
+   "poster": "posters/animal-farm-2025.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with Angel.",
+     "how": "inc",
+     "svc": "Angel"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Animal Farm",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "angel",
+     "name": "Angel",
+     "url": "https://www.angel.com/title/movie/cc705d1e-32a6-4bbe-9ee7-15bdeccc855a?utm_source=catalog_feed"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9df48639-fb79-4459-98e3-13c3de1132d0"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "Not rated by CSM",
+   "glow": "rgba(235,179,165,.35)",
+   "id": "goat-2026",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Plugged In review doesn't mention any."
+   },
+   "line": "A small goat gets a shot at the pros in a rough, full-contact animal sport called roarball.",
+   "poster": "posters/goat-2026.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $5.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "GOAT",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82710848"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ba8df96-80f1-49bf-af00-f861d23eb08a"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(224,235,213,.35)",
+   "id": "aang-the-last-airbender-2026",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Aang and his friends go on a world-wide quest for an ancient power to save the Air Nomads' culture.",
+   "poster": "posters/aang-the-last-airbender-2026.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 99,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Buy $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Avatar Aang: The Last Airbender",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://www.paramountplus.com/movies/avatar-aang-the-last-airbender/ALVE01KRF3YJMCEJB92T78193MJ4HP?searchReferral=publisher&source=search-feeds"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5e42bcf1-8d2c-41cd-a3b6-f1e248c42049"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(234,140,104,.35)",
+   "id": "holiday-ever-after-a-disney-world-wish-come-true",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Two families visiting Disney World at Christmas look for some holiday magic.",
+   "poster": "posters/holiday-ever-after-a-disney-world-wish-come-true.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 0,
+     "w": "Very little"
+    }
+   ],
+   "runtime": 85,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Hallmark+ channel on Prime"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Hallmark+ channel on Apple TV"
+    }
+   ],
+   "title": "Holiday Ever After: A Disney World Wish Come True",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/02ce906d-cfa7-401a-a6e7-0d13f8e2af95"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(234,147,90,.35)",
+   "id": "paw-patrol-3",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "The pups find an island of dinosaurs and have to rescue everyone when a volcano erupts.",
+   "poster": "posters/paw-patrol-3.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 89,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $5.99. Buy $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Fandango"
+    }
+   ],
+   "title": "PAW Patrol: The Dino Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://www.paramountplus.com/movies/paw-patrol-the-dino-movie/ALVE01KYJ9EVR6EPT8WRKSSPZWPS8N?searchReferral=publisher&source=search-feeds"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7f2e332e-ed9a-4eb2-9bec-42038297f624"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(235,223,172,.35)",
+   "id": "three-bags-full-a-sheep-detective-movie",
+   "lg": {
+    "state": "note",
+    "text": "Common Sense Media notes only that \"African American actor Regina Hall voices one of the sheep, as does nonbinary actor Bella Ramsey.\" That is about a voice actor, not a character or storyline. The review mentions no gay content."
+   },
+   "line": "A flock of sheep sets out to solve the mystery of what happened to their shepherd.",
+   "poster": "posters/three-bags-full-a-sheep-detective-movie.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 109,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Sheep Detectives",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c78b3cef-7f5d-4cc9-907c-455e713d1649"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c78b3cef-7f5d-4cc9-907c-455e713d1649"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(234,165,135,.35)",
+   "id": "the-man-with-the-bag",
+   "lg": {
+    "state": "note",
+    "text": "Common Sense Media's diversity note says: \"A beloved elf is played by a gay man.\" That is about the actor; it doesn't describe a gay character or storyline. The review mentions no other LGBTQ content."
+   },
+   "line": "Santa teams up with an ex-con to get his stolen magic bag back before Christmas.",
+   "poster": "posters/the-man-with-the-bag.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 114,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    }
+   ],
+   "title": "The Man with the Bag",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
+    }
+   ],
+   "year": 2026
+  },
+  {
    "age": "CSM 7+",
    "glow": "rgba(220,40,50,.35)",
    "id": "carmen-sandiego-2019",
@@ -2609,5 +3199,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-09T04:07:52Z"
+ "updated": "2026-12-09T21:07:50Z"
 }
