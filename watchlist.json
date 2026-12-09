@@ -815,69 +815,6 @@
    "year": 2022
   },
   {
-   "age": "CSM 5+",
-   "glow": "rgba(80,140,255,.35)",
-   "id": "paw-patrol-the-mighty-movie-2023",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "After a meteor gives the pups superpowers, they face a scheming scientist and Mayor Humdinger.",
-   "poster": "posters/paw-patrol-the-mighty-movie-2023.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 92,
-   "stream": [
-    {
-     "d": "Included: Paramount+ channel in your Prime Video.",
-     "how": "inc",
-     "svc": "Paramount+ on Prime Video"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "PAW Patrol: The Mighty Movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video (Paramount+)",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e8f89945-311a-4d95-b181-fafd95fef3ee"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e8f89945-311a-4d95-b181-fafd95fef3ee"
-    }
-   ],
-   "year": 2023
-  },
-  {
    "age": "CSM 7+",
    "glow": "rgba(60,140,255,.35)",
    "id": "smurfs-2025",
@@ -1773,6 +1710,72 @@
    "year": 2017
   },
   {
+   "age": "CSM 5+",
+   "glow": "rgba(80,140,255,.35)",
+   "id": "paw-patrol-the-mighty-movie-2023",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "After a meteor gives the pups superpowers, they face a scheming scientist and Mayor Humdinger.",
+   "poster": "posters/paw-patrol-the-mighty-movie-2023.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 92,
+   "stars": 4,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "PAW Patrol: The Mighty Movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e8f89945-311a-4d95-b181-fafd95fef3ee"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e8f89945-311a-4d95-b181-fafd95fef3ee"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2023
+  },
+  {
    "age": "CSM 7+",
    "glow": "rgba(110,90,225,.35)",
    "id": "the-super-mario-galaxy-movie",
@@ -1806,6 +1809,7 @@
     }
    ],
    "runtime": 98,
+   "stars": 5,
    "stream": [
     {
      "d": "Included with Netflix.",
@@ -2605,5 +2609,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-08T16:08:46Z"
+ "updated": "2026-12-09T04:07:52Z"
 }
