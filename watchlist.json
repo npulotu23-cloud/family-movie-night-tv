@@ -1642,85 +1642,6 @@
    "year": 2022
   },
   {
-   "age": "CSM 9+",
-   "glow": "rgba(60,140,230,.35)",
-   "id": "transformers-one",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "Before they were Optimus Prime and Megatron, two robot friends on Cybertron uncover a secret that turns them into enemies.",
-   "poster": "posters/transformers-one.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 3,
-     "w": "A lot"
-    }
-   ],
-   "runtime": 104,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
-    },
-    {
-     "d": "Add-on inside Prime Video. Not included with Prime.",
-     "how": "ch",
-     "svc": "MGM+ Amazon Channel"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Transformers One",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81783924"
-    },
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
-    }
-   ],
-   "year": 2024
-  },
-  {
    "age": "CSM 6+",
    "glow": "rgba(250,200,60,.35)",
    "id": "despicable-me-4",
@@ -2173,6 +2094,88 @@
    "year": 2017
   },
   {
+   "age": "CSM 9+",
+   "glow": "rgba(60,140,230,.35)",
+   "id": "transformers-one",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Before they were Optimus Prime and Megatron, two robot friends on Cybertron uncover a secret that turns them into enemies.",
+   "poster": "posters/transformers-one.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 104,
+   "stars": 4,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "MGM+ Amazon Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Transformers One",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81783924"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8d227fa5-dc8e-45bf-be48-bc4f0defe16f"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2024
+  },
+  {
    "age": "CSM 6+",
    "glow": "rgba(255,210,50,.35)",
    "id": "minions-the-rise-of-gru-2022",
@@ -2206,6 +2209,7 @@
     }
    ],
    "runtime": 87,
+   "stars": 4,
    "stream": [
     {
      "d": "Included with Netflix.",
@@ -3204,5 +3208,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-12T21:08:00Z"
+ "updated": "2026-12-13T21:08:18Z"
 }
