@@ -214,70 +214,6 @@
    "year": 2026
   },
   {
-   "age": "Not rated by CSM",
-   "glow": "rgba(235,179,165,.35)",
-   "id": "goat-2026",
-   "lg": {
-    "state": "none",
-    "text": "None found. The Plugged In review doesn't mention any."
-   },
-   "line": "A small goat gets a shot at the pros in a rough, full-contact animal sport called roarball.",
-   "poster": "posters/goat-2026.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 100,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Rent $5.99. Buy $7.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "GOAT",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/82710848"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ba8df96-80f1-49bf-af00-f861d23eb08a"
-    }
-   ],
-   "year": 2026
-  },
-  {
    "age": "CSM 9+",
    "glow": "rgba(224,235,213,.35)",
    "id": "aang-the-last-airbender-2026",
@@ -877,70 +813,6 @@
     }
    ],
    "year": 2011
-  },
-  {
-   "age": "CSM 8+",
-   "glow": "rgba(230,140,40,.35)",
-   "id": "the-croods",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "A cave family led by an overprotective dad leaves its cave and goes on a perilous adventure with a young inventor named Guy.",
-   "poster": "posters/the-croods.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 98,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Rent $3.99. Buy $7.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "The Croods",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/70143241"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
-    }
-   ],
-   "year": 2013
   },
   {
    "age": "CSM 7+",
@@ -2094,6 +1966,139 @@
    "year": 2017
   },
   {
+   "age": "CSM 8+",
+   "glow": "rgba(230,140,40,.35)",
+   "id": "the-croods",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A cave family led by an overprotective dad leaves its cave and goes on a perilous adventure with a young inventor named Guy.",
+   "poster": "posters/the-croods.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 98,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Croods",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/70143241"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d2a9f6c2-3485-d1ae-ae76-0fb4b344ce8a"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2013
+  },
+  {
+   "age": "Not rated by CSM",
+   "glow": "rgba(235,179,165,.35)",
+   "id": "goat-2026",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Plugged In review doesn't mention any."
+   },
+   "line": "A small goat gets a shot at the pros in a rough, full-contact animal sport called roarball.",
+   "poster": "posters/goat-2026.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stars": 5,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $5.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "GOAT",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82710848"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ba8df96-80f1-49bf-af00-f861d23eb08a"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2026
+  },
+  {
    "age": "CSM 9+",
    "glow": "rgba(60,140,230,.35)",
    "id": "transformers-one",
@@ -3208,5 +3213,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-13T21:08:18Z"
+ "updated": "2026-12-15T00:07:43Z"
 }
