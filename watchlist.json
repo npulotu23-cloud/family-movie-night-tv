@@ -1223,80 +1223,6 @@
    "year": 2010
   },
   {
-   "age": "CSM 9+",
-   "glow": "rgba(200,90,70,.35)",
-   "id": "kubo-and-the-two-strings",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "A boy with a magic shamisen sets off with a monkey and a beetle to find his father's armor and face his family's enemies.",
-   "poster": "posters/kubo-and-the-two-strings.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 101,
-   "stream": [
-    {
-     "d": "Included with HBO Max.",
-     "how": "inc",
-     "svc": "HBO Max"
-    },
-    {
-     "d": "Free with ads on Tubi.",
-     "how": "free",
-     "svc": "Tubi"
-    },
-    {
-     "d": "Rent $2.99. Buy from $7.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Kubo and the Two Strings",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "hbo",
-     "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/740ab18a-4b8b-4848-8a57-00a43c62fdd4?utm_source=universal_search"
-    },
-    {
-     "how": "free",
-     "key": "tubi",
-     "name": "Tubi",
-     "url": "https://tubitv.com/movies/100010429"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
-    }
-   ],
-   "year": 2016
-  },
-  {
    "age": "CSM 6+",
    "glow": "rgba(240,120,90,.35)",
    "id": "kung-fu-panda-3",
@@ -1884,6 +1810,83 @@
     }
    ],
    "year": 2017
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(200,90,70,.35)",
+   "id": "kubo-and-the-two-strings",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A boy with a magic shamisen sets off with a monkey and a beetle to find his father's armor and face his family's enemies.",
+   "poster": "posters/kubo-and-the-two-strings.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 101,
+   "stars": 4,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Free with ads on Tubi.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Rent $2.99. Buy from $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Kubo and the Two Strings",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/740ab18a-4b8b-4848-8a57-00a43c62fdd4?utm_source=universal_search"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100010429"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2eab3ab3-bca8-0f32-ba19-3116bbd639e2"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2016
   },
   {
    "age": "CSM 7+",
@@ -3217,5 +3220,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-15T16:05:55Z"
+ "updated": "2026-12-16T21:08:08Z"
 }
