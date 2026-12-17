@@ -150,70 +150,6 @@
    "year": 2026
   },
   {
-   "age": "Not rated by CSM",
-   "glow": "rgba(113,194,234,.35)",
-   "id": "animal-farm-2025",
-   "lg": {
-    "state": "none",
-    "text": "None found. The Plugged In review doesn't mention any."
-   },
-   "line": "Farm animals rebel against their owner, then watch the pigs in charge turn into rulers of their own.",
-   "poster": "posters/animal-farm-2025.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 95,
-   "stream": [
-    {
-     "d": "Included with Angel.",
-     "how": "inc",
-     "svc": "Angel"
-    },
-    {
-     "d": "Rent $3.99. Buy $7.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Animal Farm",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "angel",
-     "name": "Angel",
-     "url": "https://www.angel.com/title/movie/cc705d1e-32a6-4bbe-9ee7-15bdeccc855a?utm_source=catalog_feed"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9df48639-fb79-4459-98e3-13c3de1132d0"
-    }
-   ],
-   "year": 2026
-  },
-  {
    "age": "CSM 9+",
    "glow": "rgba(224,235,213,.35)",
    "id": "aang-the-last-airbender-2026",
@@ -405,59 +341,6 @@
      "key": "amazon-rent",
      "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c78b3cef-7f5d-4cc9-907c-455e713d1649"
-    }
-   ],
-   "year": 2026
-  },
-  {
-   "age": "CSM 8+",
-   "glow": "rgba(234,165,135,.35)",
-   "id": "the-man-with-the-bag",
-   "lg": {
-    "state": "note",
-    "text": "Common Sense Media's diversity note says: \"A beloved elf is played by a gay man.\" That is about the actor; it doesn't describe a gay character or storyline. The review mentions no other LGBTQ content."
-   },
-   "line": "Santa teams up with an ex-con to get his stolen magic bag back before Christmas.",
-   "poster": "posters/the-man-with-the-bag.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 114,
-   "stream": [
-    {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
-    }
-   ],
-   "title": "The Man with the Bag",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
     }
    ],
    "year": 2026
@@ -1810,6 +1693,62 @@
     }
    ],
    "year": 2017
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(234,165,135,.35)",
+   "id": "the-man-with-the-bag",
+   "lg": {
+    "state": "note",
+    "text": "Common Sense Media's diversity note says: \"A beloved elf is played by a gay man.\" That is about the actor; it doesn't describe a gay character or storyline. The review mentions no other LGBTQ content."
+   },
+   "line": "Santa teams up with an ex-con to get his stolen magic bag back before Christmas.",
+   "poster": "posters/the-man-with-the-bag.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 114,
+   "stars": 2,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    }
+   ],
+   "title": "The Man with the Bag",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5d090e46-35fd-455a-97b6-a67d32d1cdea"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2026
   },
   {
    "age": "CSM 9+",
@@ -3220,5 +3159,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-16T21:08:08Z"
+ "updated": "2026-12-17T02:08:05Z"
 }
