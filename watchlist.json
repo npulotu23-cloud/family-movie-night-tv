@@ -207,7 +207,7 @@
      "how": "inc",
      "key": "prime",
      "name": "Prime Video (Paramount+)",
-     "url": "https://www.paramountplus.com/movies/avatar-aang-the-last-airbender/ALVE01KRF3YJMCEJB92T78193MJ4HP?searchReferral=publisher&source=search-feeds"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5e42bcf1-8d2c-41cd-a3b6-f1e248c42049"
     },
     {
      "how": "rent",
@@ -3161,5 +3161,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-17T21:08:00Z"
+ "updated": "2026-12-22T21:07:46Z"
 }
