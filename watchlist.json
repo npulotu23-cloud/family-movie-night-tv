@@ -1,6 +1,81 @@
 {
  "movies": [
   {
+   "age": "CSM 5+",
+   "glow": "rgba(255,120,190,.35)",
+   "id": "gabbys-dollhouse-the-movie-2025",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "When her dollhouse rolls away, Gabby shrinks down to rescue her cat friends from a cat-obsessed collector named Vera.",
+   "poster": "posters/gabbys-dollhouse-the-movie-2025.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 98,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy from $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Gabby's Dollhouse: The Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/82182294"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a8834caf-5ac0-475d-801b-cf5ba3a2d9c1"
+    }
+   ],
+   "year": 2025
+  },
+  {
    "age": "CSM 8+",
    "glow": "rgba(200,40,60,.35)",
    "id": "snow-white-2025",
@@ -3161,5 +3236,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-22T21:07:46Z"
+ "updated": "2026-12-25T16:07:00Z"
 }
