@@ -2,14 +2,1580 @@
  "movies": [
   {
    "age": "CSM 8+",
-   "glow": "rgba(200,40,60,.35)",
-   "id": "snow-white-2025",
+   "glow": "rgba(230,110,30,.35)",
+   "id": "avatar-the-last-airbender",
    "lg": {
     "state": "none",
     "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
    },
-   "line": "Snow White flees her jealous Evil Queen stepmother, finds seven dwarfs and a band of bandits, and rallies her kingdom to stand up for fairness.",
-   "poster": "posters/snow-white-2025.jpg",
+   "line": "An animated fantasy adventure where a young Airbender and his friends try to end a hundred-year war, with bending fights and spiritual themes.",
+   "poster": "posters/avatar-the-last-airbender.jpg",
+   "rating": "TV-Y7",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "seasons": 3,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Buy $24.97.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Avatar: The Last Airbender",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/70142405"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2cf30be6-8ebb-4bab-bf11-444582c852be"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b9a22531-8107-4f17-ad2b-15659853ec1c"
+    }
+   ],
+   "year": 2005
+  },
+  {
+   "age": "CSM 4+",
+   "glow": "rgba(255,150,40,.35)",
+   "id": "octonauts",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "An ocean-exploring preschool cartoon where a friendly crew rescues sea creatures and teaches facts about marine life.",
+   "poster": "posters/octonauts.jpg",
+   "rating": "TV-Y",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 0,
+     "w": "Very little"
+    }
+   ],
+   "seasons": 4,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Buy $62.95.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Octonauts",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80020935"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.315f02b1-a627-4ad3-980b-94f8f9e3f1e4"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.14a12fac-03b8-418d-a844-637ad28600aa"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "age": "CSM 3+",
+   "glow": "rgba(255,140,60,.35)",
+   "id": "hey-duggee",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "A gentle British preschool show where five young animals earn a badge each day under Duggee's kind guidance.",
+   "poster": "posters/hey-duggee.jpg",
+   "rating": "TV-Y",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 0,
+     "w": "None"
+    }
+   ],
+   "seasons": 5,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "Wonder Project Amazon Channel"
+    },
+    {
+     "d": "Buy $42.45.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Hey Duggee",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80989192"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bef592b4-ed46-47f4-b983-117743135c03"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/series/300010633/hey-duggee"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.54ab0fed-005a-3c26-7450-3614d5b289c1"
+    }
+   ],
+   "year": 2014
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(176,120,80,.35)",
+   "id": "we-bare-bears",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Three bear brothers try to fit in with humans in San Francisco, and the show gently teases tech and internet culture.",
+   "poster": "posters/we-bare-bears.jpg",
+   "rating": "TV-Y7",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 0,
+     "w": "Very little"
+    }
+   ],
+   "seasons": 4,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    }
+   ],
+   "title": "We Bare Bears",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/8d67b7ab-abe5-486e-ab89-6980a88ac7f8"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "age": "CSM 2+",
+   "glow": "rgba(255,170,60,.35)",
+   "id": "ms-rachel",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "A cheerful live-action toddler show where teacher Ms. Rachel uses songs, play and sign language to teach first words, numbers and more.",
+   "poster": "posters/ms-rachel.jpg",
+   "rating": "TV-Y",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 0,
+     "w": "None"
+    }
+   ],
+   "seasons": 3,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Ms. Rachel",
+   "type": "show",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81975233"
+    }
+   ],
+   "year": 2025
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(235,202,139,.35)",
+   "id": "the-magic-faraway-tree",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Siblings who move to the countryside find a magic tree that leads to strange lands.",
+   "poster": "posters/the-magic-faraway-tree.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 110,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $9.99. Buy $14.96.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Magic Faraway Tree",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/05329aa2-ffc1-457e-b5a3-2f9b631345d8?utm_source=universal_search"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.cbbb889f-98ad-4708-a400-efedeccb778e"
+    }
+   ],
+   "year": 2026
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(235,149,82,.35)",
+   "id": "the-prince-of-egypt",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Animated musical retelling of Moses, from his upbringing as a prince of Egypt to leading the Hebrews out of slavery.",
+   "poster": "posters/the-prince-of-egypt.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 99,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Prince of Egypt",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/18171022"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.44b4ce8e-4093-a196-ad1d-24ecf26178a1"
+    }
+   ],
+   "year": 1998
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(148,222,234,.35)",
+   "id": "shrek",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A grumpy ogre and a talkative donkey set out to rescue a princess so the ogre can get his swamp back.",
+   "poster": "posters/shrek.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 90,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Separate subscription. Not one of your services.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Shrek",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/60020686"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/shrek/b6303073-41bf-3644-8e71-0e8278c33678"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.dab0a83d-a456-2887-7423-48e96de4e8c7"
+    }
+   ],
+   "year": 2001
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(203,235,232,.35)",
+   "id": "lere-de-glace",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "A mammoth, a sloth and a saber-toothed tiger team up to return a lost human baby to his tribe as the ice age closes in.",
+   "poster": "posters/lere-de-glace.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 81,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Ice Age",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/60022702"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a0a9f72a-9917-a93a-4a56-d0c2ab3cd68c"
+    }
+   ],
+   "year": 2002
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(49,171,235,.35)",
+   "id": "the-polar-express",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A doubting boy boards a magical train to the North Pole on Christmas Eve and has a series of thrilling adventures along the way.",
+   "poster": "posters/the-polar-express.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 100,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $2.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Polar Express",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/f98c234d-660a-417e-9732-0d920d4b40f8?utm_source=universal_search"
+    },
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/ba45ea5b-40ce-492b-bdb8-ed912fee57c6"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.71df62ca-d7a1-4626-aa07-27836d37e8d9"
+    }
+   ],
+   "year": 2004
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(235,181,86,.35)",
+   "id": "night-at-the-museum",
+   "lg": {
+    "state": "found",
+    "text": "Plugged In: \"Jedediah is obviously quoting from Brokeback Mountain when he tells Octavius, 'I can't quit you.' (The New York Times goes so far as to report, 'Bizarrely, the movie gives their dispute a gay subtext.')\" Common Sense Media doesn't mention any."
+   },
+   "line": "A new night watchman discovers that the museum's exhibits come to life after dark.",
+   "poster": "posters/night-at-the-museum.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 108,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Fandango"
+    }
+   ],
+   "title": "Night at the Museum",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/29c89abf-b956-4893-add2-804ce0dbe5d7"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.18b848fb-8a2f-ec97-af0d-0892c9261131"
+    }
+   ],
+   "year": 2006
+  },
+  {
+   "age": "CSM 4+",
+   "glow": "rgba(242,101,32,.35)",
+   "id": "horton-hears-a-who",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "An elephant hears a tiny town living on a speck of dust and sets out to protect it while the jungle calls him crazy.",
+   "poster": "posters/horton-hears-a-who.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 86,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Wonder Project channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Horton Hears a Who!",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/70077554"
+    },
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/869dbade-006e-4c97-919b-81a889473c8b?utm_source=universal_search"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eaa9f6ca-28fd-7eca-95d0-41bac965311e"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eaa9f6ca-28fd-7eca-95d0-41bac965311e"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "age": "CSM 10+",
+   "glow": "rgba(235,179,147,.35)",
+   "id": "the-chronicles-of-narnia-the-voyage-of-the-dawn-treader",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Lucy, Edmund and their cousin Eustace sail with Prince Caspian to rescue seven lost lords on islands full of dangers.",
+   "poster": "posters/the-chronicles-of-narnia-the-voyage-of-the-dawn-treader.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 113,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Wonder Project channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/3065d1b7-201d-41f1-a302-86e4b12d822c"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.9ea9f6fa-08d0-025a-b1a2-09e7189870b6"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "age": "CSM 10+",
+   "glow": "rgba(114,216,235,.35)",
+   "id": "rango",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A pet chameleon who loves to act becomes the sheriff of a dusty Western town and has to find out who is hoarding its water.",
+   "poster": "posters/rango.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 109,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Rango",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4780c5ee-4e16-44af-a4d3-9dd0283e7b0d"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f7a166fa-4e93-4521-9d6f-dc3ef8f4a349"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(112,160,235,.35)",
+   "id": "rise-of-the-guardians-3d",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Santa, the Easter Bunny, the Tooth Fairy and Jack Frost team up to stop the Boogeyman from snuffing out children's belief in them.",
+   "poster": "posters/rise-of-the-guardians-3d.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 97,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Separate subscription. Not one of your services.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Rise of the Guardians",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/5f2b7879-8300-437e-981d-5fedabf32cfd?utm_source=universal_search"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
+    }
+   ],
+   "year": 2012
+  },
+  {
+   "age": "CSM 10+",
+   "glow": "rgba(235,139,87,.35)",
+   "id": "percy-jackson-sea-of-monsters",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Percy and his friends sail into the Sea of Monsters to find the Golden Fleece and save their camp.",
+   "poster": "posters/percy-jackson-sea-of-monsters.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 107,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Percy Jackson: Sea of Monsters",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/819a44f3-ce68-4e16-bc1a-d5ab346e7baf?utm_source=universal_search"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b0b860af-d9e5-9d36-1d01-215f583142c2"
+    }
+   ],
+   "year": 2013
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(235,182,124,.35)",
+   "id": "night-at-the-museum-secret-of-the-tomb",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Larry and his living museum exhibits travel to London to find out why the magic tablet that animates them is failing.",
+   "poster": "posters/night-at-the-museum-secret-of-the-tomb.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 97,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Night at the Museum: Secret of the Tomb",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/eefd84d7-01a2-419e-941c-631efaad118a"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ca9f6c4-1dc0-0aaa-59f8-d62af1f13d9e"
+    }
+   ],
+   "year": 2014
+  },
+  {
+   "age": "CSM 11+",
+   "glow": "rgba(204,235,233,.35)",
+   "id": "max-2015",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A teenager bonds with the traumatized Marine dog he inherits from his brother and gets pulled into an arms-smuggling plot.",
+   "poster": "posters/max-2015.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 111,
+   "stream": [
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "MGM+ channel on Prime"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "MGM Plus Roku Premium Channel"
+    },
+    {
+     "d": "Rent $4.99. Buy $1.45.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Max",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100028456"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7ea9f774-7f17-f19e-e8aa-2d47b723c222"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "age": "CSM 4+",
+   "glow": "rgba(221,179,235,.35)",
+   "id": "peanuts",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Charlie Brown tries to win the attention of the new Little Red-Haired Girl while Snoopy battles the Red Baron in his imagination.",
+   "poster": "posters/peanuts.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 88,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Rent $2.99. Buy $4.15.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Peanuts Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80057058"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8aa9f7c3-a0ef-cc47-d9c5-be3479917d74"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(255,170,60,.35)",
+   "id": "sing-2016",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A koala theater owner stages a singing contest to save his failing theater, drawing in a cast of hopeful animals chasing their own dreams.",
+   "poster": "posters/sing-2016.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 108,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Subscription.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Sing",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80117526"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/sing-3d/43312009-1745-3e97-b1ed-a9b1fce2357a"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.02ac577a-2d2f-5258-32c6-77748549e3c3"
+    }
+   ],
+   "year": 2016
+  },
+  {
+   "age": "CSM 12+",
+   "glow": "rgba(235,172,126,.35)",
+   "id": "greater",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "The true story of Brandon Burlsworth, an overweight walk-on who worked his way into a starting role for the Arkansas Razorbacks.",
+   "poster": "posters/greater.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 130,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Included with Angel.",
+     "how": "inc",
+     "svc": "Angel"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Plex"
+    },
+    {
+     "d": "Separate subscription. Not one of your services.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "UP Faith & Family channel on Apple TV"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "UP Faith & Family channel on Prime "
+    },
+    {
+     "d": "Rent $2.60. Buy $6.99.",
+     "how": "rent",
+     "svc": "Fandango, Amazon"
+    }
+   ],
+   "title": "Greater",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b8bb1140-8f1e-74dd-af4b-cae9e21e7a56"
+    },
+    {
+     "how": "inc",
+     "key": "angel",
+     "name": "Angel",
+     "url": "https://www.angel.com/title/movie/e65cdfc9-dabe-47a3-b408-275589eb2c56?utm_source=catalog_feed"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/649961"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/greater/f2de14a8-750a-3ae0-a896-06ff43d37db8"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b8bb1140-8f1e-74dd-af4b-cae9e21e7a56"
+    }
+   ],
+   "year": 2016
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(65,164,235,.35)",
+   "id": "smurfs-the-lost-village",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Smurfette sets out to find a hidden village of Smurfs before the wizard Gargamel does.",
+   "poster": "posters/smurfs-the-lost-village.jpg",
    "rating": "PG",
    "rows": [
     {
@@ -29,16 +1595,575 @@
     },
     {
      "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 89,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Sony Pictures Core channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $8.50.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Smurfs: The Lost Village",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80121839"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.68ada738-a40b-1e2f-1e18-d72d80758230"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.68ada738-a40b-1e2f-1e18-d72d80758230"
+    }
+   ],
+   "year": 2017
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(250,200,40,.35)",
+   "id": "the-lego-batman-movie-2017",
+   "lg": {
+    "state": "note",
+    "text": "Plugged In: \"Batman and Joker's connection is never, ever romantic. But it does appropriate the language of a romantic breakup,\" played as a \"bromance\" for laughs. The Common Sense Media review mentions no gay or LGBTQ content."
+   },
+   "line": "A lonely, self-absorbed Batman must learn to accept help from friends and a new adopted sidekick when the Joker unleashes Gotham's worst villains.",
+   "poster": "posters/the-lego-batman-movie-2017.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
      "l": 2,
      "w": "Some"
     }
    ],
-   "runtime": 109,
+   "runtime": 104,
    "stream": [
     {
-     "d": "Included with Prime Video.",
+     "d": "Included with HBO Max.",
      "how": "inc",
-     "svc": "Prime Video"
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Rent $5.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The LEGO Batman Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
+    }
+   ],
+   "year": 2017
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(235,168,53,.35)",
+   "id": "despicable-me-3",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Gru meets his long-lost twin brother Dru while a washed-up 80s child star villain threatens Hollywood.",
+   "poster": "posters/despicable-me-3.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 90,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Despicable Me 3",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80166314"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f"
+    }
+   ],
+   "year": 2017
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(119,150,234,.35)",
+   "id": "next-gen",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "An angry, lonely girl befriends a secret experimental robot that escaped from a tech company's lab.",
+   "poster": "posters/next-gen.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 105,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Next Gen",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80988892"
+    }
+   ],
+   "year": 2018
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(120,190,70,.35)",
+   "id": "dr-seuss-the-grinch-2018",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A grumpy green hermit plots to steal Christmas from Whoville until a little girl's kindness gets to him.",
+   "poster": "posters/dr-seuss-the-grinch-2018.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 86,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy from $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Dr. Seuss' The Grinch",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80996790"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bcb3c57a-7581-7d30-af92-0db26d4103cd"
+    }
+   ],
+   "year": 2018
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(110,170,255,.35)",
+   "id": "smallfoot-2018",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A young yeti who spots a human defies his village's stone laws, setting off a funny adventure that challenges what both sides believe about each other.",
+   "poster": "posters/smallfoot-2018.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 96,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Rent $4.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Smallfoot",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.70b3b363-ceee-e19a-206b-bbd4de5caa80"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.70b3b363-ceee-e19a-206b-bbd4de5caa80"
+    }
+   ],
+   "year": 2018
+  },
+  {
+   "age": "CSM 11+",
+   "glow": "rgba(235,166,70,.35)",
+   "id": "the-house-with-a-clock-in-its-walls",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "An orphaned boy moves in with his warlock uncle and a witch neighbor and must stop a dark spell hidden in the walls of a spooky old house.",
+   "poster": "posters/the-house-with-a-clock-in-its-walls.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 105,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $6.54.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The House with a Clock in Its Walls",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80986886"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6ab2ed33-4a85-65b9-b4f9-e15b188fbf45"
+    }
+   ],
+   "year": 2018
+  },
+  {
+   "age": "CSM 10+",
+   "glow": "rgba(235,185,185,.35)",
+   "id": "the-christmas-chronicles",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Two siblings try to catch Santa on camera and end up helping him rescue Christmas after his sleigh crashes.",
+   "poster": "posters/the-christmas-chronicles.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 104,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "The Christmas Chronicles",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80199682"
+    }
+   ],
+   "year": 2018
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(210,110,70,.35)",
+   "id": "klaus-2019",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A lazy postman sent to a feuding Arctic town teams up with a reclusive toymaker and starts the legend of Santa Claus.",
+   "poster": "posters/klaus-2019.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 96,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Klaus",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80183187"
+    }
+   ],
+   "year": 2019
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(110,143,234,.35)",
+   "id": "the-secret-life-of-pets-2",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Max the terrier gets nervous about his family's changes, and a trip to the farm and a circus rescue test his courage.",
+   "poster": "posters/the-secret-life-of-pets-2.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 86,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
     },
     {
      "d": "Free with ads.",
@@ -46,44 +2171,1225 @@
      "svc": "Tubi"
     },
     {
-     "d": "Free with ads.",
-     "how": "free",
-     "svc": "The Roku Channel"
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
     },
     {
-     "d": "Free with ads.",
-     "how": "free",
-     "svc": "Plex"
-    },
-    {
-     "d": "Rent $1.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
-   "title": "Snow White",
+   "title": "The Secret Life of Pets 2",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22b58252-2865-a49f-b34a-4b40339d1480"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100034844"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22b58252-2865-a49f-b34a-4b40339d1480"
+    }
+   ],
+   "year": 2019
+  },
+  {
+   "age": "CSM 10+",
+   "glow": "rgba(235,178,178,.35)",
+   "id": "the-kid-who-would-be-king",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "A schoolboy pulls Excalibur from a stone and leads his friends and former bullies in a fight against an evil enchantress.",
+   "poster": "posters/the-kid-who-would-be-king.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 120,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $14.89.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Kid Who Would Be King",
    "type": "movie",
    "watch": [
     {
      "how": "inc",
      "key": "prime",
      "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
-    },
-    {
-     "how": "free",
-     "key": "tubi",
-     "name": "Tubi",
-     "url": "https://tubitv.com/movies/100048371"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.78b438a4-4615-3c3e-fec3-eda8ac0776a0"
     },
     {
      "how": "rent",
      "key": "amazon-rent",
      "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.78b438a4-4615-3c3e-fec3-eda8ac0776a0"
     }
    ],
-   "year": 2025
+   "year": 2019
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(111,171,235,.35)",
+   "id": "the-angry-birds-movie-2",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "Red the bird and his old enemies the pigs team up against a new threat to both their islands.",
+   "poster": "posters/the-angry-birds-movie-2.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 97,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $12.39.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Angry Birds Movie 2",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81073593"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.96b627b4-b938-38cd-d08a-0e6e59e58d0a"
+    }
+   ],
+   "year": 2019
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(235,148,169,.35)",
+   "id": "jingle-jangle-a-christmas-journey",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A once-great toymaker who has lost his spark is reawakened by his inventive young granddaughter in a musical holiday fantasy.",
+   "poster": "posters/jingle-jangle-a-christmas-journey.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 122,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Jingle Jangle: A Christmas Journey",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80232043"
+    }
+   ],
+   "year": 2020
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(49,169,235,.35)",
+   "id": "finding-ohana",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Two Brooklyn siblings visiting Hawaii join local kids on a treasure hunt through caves that may hold a lost pirate fortune.",
+   "poster": "posters/finding-ohana.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 123,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Finding ʻOhana",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81023618"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(149,155,235,.35)",
+   "id": "vivo",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A musical kinkajou travels from Havana to Miami with a spirited girl to deliver his late owner's love song.",
+   "poster": "posters/vivo.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 96,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $12.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Vivo",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81199052"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.658b8d13-a66e-4c54-a46d-ffb863c78bf6"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 4+",
+   "glow": "rgba(156,189,235,.35)",
+   "id": "paw-patrol-the-movie",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "The puppy rescue team heads to Adventure City to stop a mayor whose selfish schemes keep putting people in danger.",
+   "poster": "posters/paw-patrol-the-movie.jpg",
+   "rating": "G",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 86,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "PAW Patrol: The Movie",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ed159873-ed54-4483-9c29-2d6bb9757110"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ed159873-ed54-4483-9c29-2d6bb9757110"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(229,229,235,.35)",
+   "id": "a-boy-called-christmas",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review mentions LGBTQ+ only to say there is no LGBTQ+ diversity among the characters."
+   },
+   "line": "A boy and his pet mouse travel north with a reindeer to find his father and the hidden elf village in this origin story of Father Christmas.",
+   "poster": "posters/a-boy-called-christmas.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 106,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Buy $22.20.",
+     "how": "rent",
+     "svc": "Digital stores"
+    }
+   ],
+   "title": "A Boy Called Christmas",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81029733"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://www.amazon.com/dp/B0BBYBDTW6?tag=justwatch09-20&linkCode=osi&th=1&psc=1"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(235,90,11,.35)",
+   "id": "space-jam-a-new-legacy",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "LeBron James teams up with the Looney Tunes for a high-stakes basketball game inside a digital world to rescue his son.",
+   "poster": "posters/space-jam-a-new-legacy.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 115,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $2.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Space Jam: A New Legacy",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/553302dd-ba13-4421-a1bb-6101e6ff1a3b?utm_source=universal_search"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d4451078-502a-4305-8819-393bb3a464b2"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(230,150,60,.35)",
+   "id": "back-to-the-outback-2021",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Deadly Australian animals escape their zoo and head for the wild with a zookeeper on their tail.",
+   "poster": "posters/back-to-the-outback-2021.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 92,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Back to the Outback",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81002813"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(120,190,255,.35)",
+   "id": "the-boss-baby-family-business-2021",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Two grown brothers are shrunk back to kids by a baby formula so they can stop a villain at a competitive school who plans to control children.",
+   "poster": "posters/the-boss-baby-family-business-2021.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 97,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "The Boss Baby: Family Business",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.35307d7c-48fe-422e-9e59-e3233f23df07"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.35307d7c-48fe-422e-9e59-e3233f23df07"
+    }
+   ],
+   "year": 2021
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(223,127,235,.35)",
+   "id": "hotel-transylvania-transformania",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Dracula's monster friends are accidentally turned human while his son-in-law Johnny becomes a monster, and they race to reverse it.",
+   "poster": "posters/hotel-transylvania-transformania.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 92,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Rent $3.99. Buy $14.39.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Hotel Transylvania: Transformania",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3a1c3b5e-9245-47d7-abc2-3adda85afacf"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3a1c3b5e-9245-47d7-abc2-3adda85afacf"
+    }
+   ],
+   "year": 2022
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(60,170,110,.35)",
+   "id": "lyle-lyle-crocodile-2022",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A boy and his family discover a singing crocodile living in their New York attic and must protect him from his greedy showman owner.",
+   "poster": "posters/lyle-lyle-crocodile-2022.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 106,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Lyle, Lyle, Crocodile",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/7e467918-4899-4c0e-b2d1-b4200db6924a"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ccaf88ce-bad7-4f48-bdf6-38d153afb88a"
+    }
+   ],
+   "year": 2022
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(142,202,235,.35)",
+   "id": "journey-to-bethlehem",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A musical retelling of the Nativity story following Mary and Joseph from their betrothal to the birth of Jesus.",
+   "poster": "posters/journey-to-bethlehem.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 99,
+   "stream": [
+    {
+     "d": "Included with Hulu.",
+     "how": "inc",
+     "svc": "Hulu"
+    },
+    {
+     "d": "Rent $3.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Journey to Bethlehem",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hulu",
+     "name": "Hulu",
+     "url": "https://www.hulu.com/watch/b48eb610-9ea9-4e21-b812-d593dbd1a6f0"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.490af090-7e23-4bf6-93fc-ff3a808ff503"
+    }
+   ],
+   "year": 2023
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(235,177,80,.35)",
+   "id": "the-monkey-king-2023",
+   "lg": {
+    "state": "none",
+    "text": "None found. The Common Sense Media review doesn't mention any."
+   },
+   "line": "The Monkey King, newly freed from a mountain, helps a girl and her village against demons on a journey west.",
+   "poster": "posters/the-monkey-king-2023.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 92,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "The Monkey King",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80237245"
+    }
+   ],
+   "year": 2023
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(143,199,235,.35)",
+   "id": "chupa-2022",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A boy visiting family in Mexico befriends a young chupacabra and has to protect it from capture.",
+   "poster": "posters/chupa-2022.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 95,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    }
+   ],
+   "title": "Chupa",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80992263"
+    }
+   ],
+   "year": 2023
+  },
+  {
+   "age": "CSM 9+",
+   "glow": "rgba(235,127,41,.35)",
+   "id": "spider-man-into-the-spider-verse-2",
+   "lg": {
+    "state": "note",
+    "text": "Plugged In: \"a brief glimpse at a poster above [Gwen's] bedroom door that reads 'Protect Trans Kids.' And her father... appears to be wearing a trans flag badge,\" adding that online chatter speculates \"whether Gwen is trans or at least symbolically representing the trans community.\" Common Sense Media notes only that the voice actor of Sun-Spider is \"disabled and queer\"; it reports no gay characters."
+   },
+   "line": "Teen Miles Morales is pulled into a multiverse team of Spider-heroes and clashes with them over fate and family.",
+   "poster": "posters/spider-man-into-the-spider-verse-2.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 3,
+     "w": "A lot"
+    }
+   ],
+   "runtime": 140,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $9.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Spider-Man: Across the Spider-Verse",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7a5ee336-1492-4170-bc14-94a83749b0d3"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7a5ee336-1492-4170-bc14-94a83749b0d3"
+    }
+   ],
+   "year": 2023
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(174,228,235,.35)",
+   "id": "unsung-hero-2024",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "An Australian family moves to Nashville to chase a music career and faces hard times along the way.",
+   "poster": "posters/unsung-hero-2024.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 113,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Lionsgate+ channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Unsung Hero",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.91968b19-b37c-4f5c-a1bc-cc8e4a7c402d"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.91968b19-b37c-4f5c-a1bc-cc8e4a7c402d"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 6+",
+   "glow": "rgba(235,184,181,.35)",
+   "id": "if-2024",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "A girl who can see people's forgotten imaginary friends helps them find new children to befriend.",
+   "poster": "posters/if-2024.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 2,
+     "w": "Some"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 104,
+   "stream": [
+    {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy $5.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "If",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.022f77c4-0343-4052-a4a0-64bebff9a9f3"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.509601d5-1802-4c61-b226-123984664307"
+    }
+   ],
+   "year": 2024
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(70,90,200,.35)",
+   "id": "orion-and-the-dark-2024",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "An anxious boy is taken on a night-long adventure by the Dark itself to learn to face his fears.",
+   "poster": "posters/orion-and-the-dark-2024.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 1,
+     "w": "Mild"
+    }
+   ],
+   "runtime": 93,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    }
+   ],
+   "title": "Orion and the Dark",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81476885"
+    },
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
+    }
+   ],
+   "year": 2024
   },
   {
    "age": "CSM 6+",
@@ -1554,6 +4860,93 @@
     }
    ],
    "year": 2017
+  },
+  {
+   "age": "CSM 8+",
+   "glow": "rgba(200,40,60,.35)",
+   "id": "snow-white-2025",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Snow White flees her jealous Evil Queen stepmother, finds seven dwarfs and a band of bandits, and rallies her kingdom to stand up for fairness.",
+   "poster": "posters/snow-white-2025.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 109,
+   "stars": 2,
+   "stream": [
+    {
+     "d": "Included with Prime Video.",
+     "how": "inc",
+     "svc": "Prime Video"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "The Roku Channel"
+    },
+    {
+     "d": "Free with ads.",
+     "how": "free",
+     "svc": "Plex"
+    },
+    {
+     "d": "Rent $1.99. Buy $7.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Snow White",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
+    },
+    {
+     "how": "free",
+     "key": "tubi",
+     "name": "Tubi",
+     "url": "https://tubitv.com/movies/100048371"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.21095347-38e9-4f2d-a9df-acea4697f919"
+    }
+   ],
+   "watched": true,
+   "year": 2025
   },
   {
    "age": "CSM 7+",
@@ -3176,5 +6569,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-28T21:08:40Z"
+ "updated": "2026-12-29T16:05:48Z"
 }
