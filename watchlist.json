@@ -1014,86 +1014,6 @@
    "year": 2011
   },
   {
-   "age": "CSM 7+",
-   "glow": "rgba(112,160,235,.35)",
-   "id": "rise-of-the-guardians-3d",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "Santa, the Easter Bunny, the Tooth Fairy and Jack Frost team up to stop the Boogeyman from snuffing out children's belief in them.",
-   "poster": "posters/rise-of-the-guardians-3d.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 0,
-     "w": "Very little"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 0,
-     "w": "None"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 97,
-   "stream": [
-    {
-     "d": "Included with HBO Max.",
-     "how": "inc",
-     "svc": "HBO Max"
-    },
-    {
-     "d": "Separate subscription. Not one of your services.",
-     "how": "sub",
-     "svc": "Peacock"
-    },
-    {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "HBO Max channel on Prime"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Rise of the Guardians",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "hbo",
-     "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/5f2b7879-8300-437e-981d-5fedabf32cfd?utm_source=universal_search"
-    },
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
-    }
-   ],
-   "year": 2012
-  },
-  {
    "age": "CSM 10+",
    "glow": "rgba(235,139,87,.35)",
    "id": "percy-jackson-sea-of-monsters",
@@ -1706,70 +1626,6 @@
      "key": "amazon-rent",
      "name": "Amazon",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
-    }
-   ],
-   "year": 2017
-  },
-  {
-   "age": "CSM 7+",
-   "glow": "rgba(235,168,53,.35)",
-   "id": "despicable-me-3",
-   "lg": {
-    "state": "none",
-    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
-   },
-   "line": "Gru meets his long-lost twin brother Dru while a washed-up 80s child star villain threatens Hollywood.",
-   "poster": "posters/despicable-me-3.jpg",
-   "rating": "PG",
-   "rows": [
-    {
-     "k": "Swearing & profanity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Sexual content & innuendo",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Clothing & nudity",
-     "l": 1,
-     "w": "Mild"
-    },
-    {
-     "k": "Violence, alcohol & more",
-     "l": 2,
-     "w": "Some"
-    }
-   ],
-   "runtime": 90,
-   "stream": [
-    {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
-     "how": "rent",
-     "svc": "Amazon, Apple TV"
-    }
-   ],
-   "title": "Despicable Me 3",
-   "type": "movie",
-   "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/80166314"
-    },
-    {
-     "how": "rent",
-     "key": "amazon-rent",
-     "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f"
     }
    ],
    "year": 2017
@@ -4798,6 +4654,155 @@
    "year": 2017
   },
   {
+   "age": "CSM 7+",
+   "glow": "rgba(235,168,53,.35)",
+   "id": "despicable-me-3",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Gru meets his long-lost twin brother Dru while a washed-up 80s child star villain threatens Hollywood.",
+   "poster": "posters/despicable-me-3.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 90,
+   "stream": [
+    {
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Despicable Me 3",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80166314"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6cae510c-ed49-0b25-acd2-b75a32d3ba9f"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2017
+  },
+  {
+   "age": "CSM 7+",
+   "glow": "rgba(112,160,235,.35)",
+   "id": "rise-of-the-guardians-3d",
+   "lg": {
+    "state": "none",
+    "text": "None found. Neither the Plugged In nor the Common Sense Media review mentions any."
+   },
+   "line": "Santa, the Easter Bunny, the Tooth Fairy and Jack Frost team up to stop the Boogeyman from snuffing out children's belief in them.",
+   "poster": "posters/rise-of-the-guardians-3d.jpg",
+   "rating": "PG",
+   "rows": [
+    {
+     "k": "Swearing & profanity",
+     "l": 1,
+     "w": "Mild"
+    },
+    {
+     "k": "Sexual content & innuendo",
+     "l": 0,
+     "w": "Very little"
+    },
+    {
+     "k": "Clothing & nudity",
+     "l": 0,
+     "w": "None"
+    },
+    {
+     "k": "Violence, alcohol & more",
+     "l": 2,
+     "w": "Some"
+    }
+   ],
+   "runtime": 97,
+   "stars": 5,
+   "stream": [
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Separate subscription. Not one of your services.",
+     "how": "sub",
+     "svc": "Peacock"
+    },
+    {
+     "d": "Add-on channel. Not included with your services.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy $4.99.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
+    }
+   ],
+   "title": "Rise of the Guardians",
+   "type": "movie",
+   "watch": [
+    {
+     "how": "inc",
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/show/5f2b7879-8300-437e-981d-5fedabf32cfd?utm_source=universal_search"
+    },
+    {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
+    },
+    {
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.32b0a83f-e0d1-371f-d8e8-2bda692740dd"
+    }
+   ],
+   "watched": true,
+   "watching": false,
+   "year": 2012
+  },
+  {
    "age": "CSM 8+",
    "glow": "rgba(40,110,255,.35)",
    "id": "sonic-the-hedgehog",
@@ -6572,5 +6577,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-29T21:08:12Z"
+ "updated": "2026-12-31T00:08:11Z"
 }
