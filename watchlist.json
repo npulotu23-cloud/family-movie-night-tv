@@ -36,17 +36,32 @@
    "seasons": 3,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Buy $24.97.",
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Included with HBO Max.",
+     "how": "inc",
+     "svc": "HBO Max"
+    },
+    {
+     "d": "Add-on inside Roku. Not included.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Buy $19.96.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -56,15 +71,21 @@
    "watch": [
     {
      "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a0297cfe-61e2-4cf0-8c01-4510fcf17c4b"
+    },
+    {
+     "how": "inc",
      "key": "netflix",
      "name": "Netflix",
      "url": "https://www.netflix.com/title/70142405"
     },
     {
      "how": "inc",
-     "key": "prime",
-     "name": "Prime Video (Paramount+)",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2cf30be6-8ebb-4bab-bf11-444582c852be"
+     "key": "hbo",
+     "name": "HBO Max",
+     "url": "https://play.hbomax.com/video/watch/8b0f3f39-b2c6-4d71-a30c-4920ff51c7fc?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -186,19 +207,14 @@
    "seasons": 5,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included with Prime Video.",
      "how": "inc",
      "svc": "Prime Video"
     },
     {
-     "d": "Free with ads.",
-     "how": "free",
-     "svc": "Tubi"
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
     },
     {
      "d": "Free with ads.",
@@ -206,12 +222,17 @@
      "svc": "The Roku Channel"
     },
     {
-     "d": "Add-on inside Prime Video. Not included with Prime.",
-     "how": "ch",
-     "svc": "Wonder Project Amazon Channel"
+     "d": "Free with ads on Tubi.",
+     "how": "free",
+     "svc": "Tubi"
     },
     {
-     "d": "Buy $42.45.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "Wonder Project channel on Prime"
+    },
+    {
+     "d": "Buy $27.96.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -221,15 +242,15 @@
    "watch": [
     {
      "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/80989192"
-    },
-    {
-     "how": "inc",
      "key": "prime",
      "name": "Prime Video",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bef592b4-ed46-47f4-b983-117743135c03"
+    },
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80989192"
     },
     {
      "how": "free",
@@ -287,9 +308,9 @@
      "svc": "Hulu"
     },
     {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
+     "d": "Buy $59.96.",
+     "how": "rent",
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "We Bare Bears",
@@ -302,10 +323,10 @@
      "url": "https://www.hulu.com/watch/8d67b7ab-abe5-486e-ab89-6980a88ac7f8"
     },
     {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
+     "how": "rent",
+     "key": "amazon-rent",
+     "name": "Amazon",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.94a9f7a6-0d83-ca8e-20f9-5f292c404d8a"
     }
    ],
    "year": 2015
@@ -404,12 +425,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Rent $9.99. Buy $14.96.",
+     "d": "Rent $5.99. Buy from $9.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -473,7 +494,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -537,12 +558,12 @@
      "svc": "Netflix"
     },
     {
-     "d": "Separate subscription. Not one of your services.",
+     "d": "Needs a Peacock subscription (not one of yours).",
      "how": "sub",
      "svc": "Peacock"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -612,7 +633,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -671,22 +692,12 @@
    "runtime": 100,
    "stream": [
     {
-     "d": "Included with HBO Max.",
-     "how": "inc",
-     "svc": "HBO Max"
-    },
-    {
      "d": "Included with Hulu.",
      "how": "inc",
      "svc": "Hulu"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "HBO Max channel on Prime"
-    },
-    {
-     "d": "Rent $2.99. Buy $7.99.",
+     "d": "Rent $2.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -694,12 +705,6 @@
    "title": "The Polar Express",
    "type": "movie",
    "watch": [
-    {
-     "how": "inc",
-     "key": "hbo",
-     "name": "HBO Max",
-     "url": "https://play.hbomax.com/show/f98c234d-660a-417e-9732-0d920d4b40f8?utm_source=universal_search"
-    },
     {
      "how": "inc",
      "key": "hulu",
@@ -756,9 +761,9 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
-     "svc": "Amazon, Fandango"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Night at the Museum",
@@ -815,6 +820,11 @@
    "runtime": 86,
    "stream": [
     {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
      "d": "Included with Netflix.",
      "how": "inc",
      "svc": "Netflix"
@@ -825,22 +835,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Included: Paramount+ channel in your Prime Video.",
-     "how": "inc",
-     "svc": "Paramount+ on Prime Video"
-    },
-    {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "Wonder Project channel on Prime"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -848,6 +848,12 @@
    "title": "Horton Hears a Who!",
    "type": "movie",
    "watch": [
+    {
+     "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eaa9f6ca-28fd-7eca-95d0-41bac965311e"
+    },
     {
      "how": "inc",
      "key": "netflix",
@@ -859,12 +865,6 @@
      "key": "hbo",
      "name": "HBO Max",
      "url": "https://play.hbomax.com/show/869dbade-006e-4c97-919b-81a889473c8b?utm_source=universal_search"
-    },
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video (Paramount+)",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.eaa9f6ca-28fd-7eca-95d0-41bac965311e"
     },
     {
      "how": "rent",
@@ -911,17 +911,7 @@
    "runtime": 113,
    "stream": [
     {
-     "d": "Included with Hulu.",
-     "how": "inc",
-     "svc": "Hulu"
-    },
-    {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "Wonder Project channel on Prime"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -929,12 +919,6 @@
    "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
    "type": "movie",
    "watch": [
-    {
-     "how": "inc",
-     "key": "hulu",
-     "name": "Hulu",
-     "url": "https://www.hulu.com/watch/3065d1b7-201d-41f1-a302-86e4b12d822c"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -985,12 +969,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Roku. Not included.",
      "how": "ch",
      "svc": "Paramount+ Roku Premium Channel"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1054,12 +1038,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1123,7 +1107,7 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1184,25 +1168,15 @@
     {
      "d": "Free with ads.",
      "how": "free",
-     "svc": "Tubi"
-    },
-    {
-     "d": "Free with ads.",
-     "how": "free",
      "svc": "The Roku Channel"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "MGM+ channel on Prime"
+     "svc": "Wonder Project channel on Prime"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "MGM Plus Roku Premium Channel"
-    },
-    {
-     "d": "Rent $4.99. Buy $1.45.",
+     "d": "Rent $4.99. Buy from $5.00.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1210,12 +1184,6 @@
    "title": "Max",
    "type": "movie",
    "watch": [
-    {
-     "how": "free",
-     "key": "tubi",
-     "name": "Tubi",
-     "url": "https://tubitv.com/movies/100028456"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -1271,7 +1239,7 @@
      "svc": "The Roku Channel"
     },
     {
-     "d": "Rent $2.99. Buy $4.15.",
+     "d": "Rent $2.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1335,12 +1303,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Subscription.",
-     "how": "sub",
-     "svc": "Peacock"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1353,12 +1316,6 @@
      "key": "netflix",
      "name": "Netflix",
      "url": "https://www.netflix.com/title/80117526"
-    },
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/sing-3d/43312009-1745-3e97-b1ed-a9b1fce2357a"
     },
     {
      "how": "rent",
@@ -1417,11 +1374,6 @@
     {
      "d": "Free with ads.",
      "how": "free",
-     "svc": "Tubi"
-    },
-    {
-     "d": "Free with ads.",
-     "how": "free",
      "svc": "The Roku Channel"
     },
     {
@@ -1430,24 +1382,24 @@
      "svc": "Plex"
     },
     {
-     "d": "Separate subscription. Not one of your services.",
+     "d": "Free with ads on Tubi.",
+     "how": "free",
+     "svc": "Tubi"
+    },
+    {
+     "d": "Needs a Peacock subscription (not one of yours).",
      "how": "sub",
      "svc": "Peacock"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "UP Faith & Family channel on Apple TV"
+     "svc": "UP Faith & Family channel on Prime"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
-     "how": "ch",
-     "svc": "UP Faith & Family channel on Prime "
-    },
-    {
-     "d": "Rent $2.60. Buy $6.99.",
+     "d": "Rent $2.60. Buy from $6.99.",
      "how": "rent",
-     "svc": "Fandango, Amazon"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Greater",
@@ -1460,6 +1412,12 @@
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b8bb1140-8f1e-74dd-af4b-cae9e21e7a56"
     },
     {
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/greater/f2de14a8-750a-3ae0-a896-06ff43d37db8"
+    },
+    {
      "how": "inc",
      "key": "angel",
      "name": "Angel",
@@ -1470,12 +1428,6 @@
      "key": "tubi",
      "name": "Tubi",
      "url": "https://tubitv.com/movies/649961"
-    },
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/greater/f2de14a8-750a-3ae0-a896-06ff43d37db8"
     },
     {
      "how": "rent",
@@ -1522,22 +1474,22 @@
    "runtime": 89,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "Sony Pictures Core channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $8.50.",
+     "d": "Rent $3.99. Buy from $7.10.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1547,15 +1499,15 @@
    "watch": [
     {
      "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/80121839"
-    },
-    {
-     "how": "inc",
      "key": "prime",
      "name": "Prime Video (Paramount+)",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.68ada738-a40b-1e2f-1e18-d72d80758230"
+    },
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/80121839"
     },
     {
      "how": "rent",
@@ -1602,12 +1554,22 @@
    "runtime": 104,
    "stream": [
     {
+     "d": "Included: Paramount+ channel in your Prime Video.",
+     "how": "inc",
+     "svc": "Paramount+ on Prime Video"
+    },
+    {
      "d": "Included with HBO Max.",
      "how": "inc",
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $5.99. Buy $7.99.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $2.99. Buy from $4.19.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1617,9 +1579,15 @@
    "watch": [
     {
      "how": "inc",
+     "key": "prime",
+     "name": "Prime Video (Paramount+)",
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e247595e-8e83-45a7-bb50-06e4736fc37e"
+    },
+    {
+     "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c52cbba3-fd10-4ed8-b565-9f683be19774"
+     "url": "https://play.hbomax.com/show/1042ce03-1313-4af5-9cea-329e9e0bf579?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -1724,7 +1692,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy from $9.99.",
+     "d": "Rent $3.99. Buy from $9.89.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1788,7 +1756,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $4.99. Buy $7.99.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $2.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -1800,7 +1773,7 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.70b3b363-ceee-e19a-206b-bbd4de5caa80"
+     "url": "https://play.hbomax.com/show/7933961a-b64e-4c42-8d5b-ddec6d51f03a?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -1852,7 +1825,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $6.54.",
+     "d": "Rent $3.99. Buy from $6.88.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2022,17 +1995,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Free with ads.",
-     "how": "free",
-     "svc": "Tubi"
-    },
-    {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Roku. Not included.",
      "how": "ch",
      "svc": "Paramount+ Roku Premium Channel"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2045,12 +2013,6 @@
      "key": "prime",
      "name": "Prime Video (Paramount+)",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22b58252-2865-a49f-b34a-4b40339d1480"
-    },
-    {
-     "how": "free",
-     "key": "tubi",
-     "name": "Tubi",
-     "url": "https://tubitv.com/movies/100034844"
     },
     {
      "how": "rent",
@@ -2097,12 +2059,7 @@
    "runtime": 120,
    "stream": [
     {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
-    },
-    {
-     "d": "Rent $3.99. Buy $14.89.",
+     "d": "Rent $3.99. Buy from $8.25.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2110,12 +2067,6 @@
    "title": "The Kid Who Would Be King",
    "type": "movie",
    "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.78b438a4-4615-3c3e-fec3-eda8ac0776a0"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -2166,7 +2117,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $12.39.",
+     "d": "Rent $3.99. Buy from $5.00.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2336,7 +2287,7 @@
      "svc": "Netflix"
     },
     {
-     "d": "Rent $3.99. Buy $12.99.",
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2400,12 +2351,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Roku. Not included.",
      "how": "ch",
      "svc": "Paramount+ Roku Premium Channel"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2469,9 +2420,9 @@
      "svc": "Netflix"
     },
     {
-     "d": "Buy $22.20.",
+     "d": "Buy $22.32.",
      "how": "rent",
-     "svc": "Digital stores"
+     "svc": "Amazon, Apple TV"
     }
    ],
    "title": "A Boy Called Christmas",
@@ -2533,12 +2484,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Rent $2.99. Buy $7.99.",
+     "d": "Rent $2.99. Buy from $7.22.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2655,7 +2606,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Add-on inside Roku. Not included.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2719,7 +2675,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy $14.39.",
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2783,7 +2739,7 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -2847,7 +2803,7 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $9.85.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3017,12 +2973,12 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $9.99.",
+     "d": "Rent $3.99. Buy from $9.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3086,12 +3042,12 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "Lionsgate+ channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3155,12 +3111,12 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Roku. Not included.",
      "how": "ch",
      "svc": "Paramount+ Roku Premium Channel"
     },
     {
-     "d": "Rent $3.99. Buy $5.99.",
+     "d": "Rent $4.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3178,7 +3134,7 @@
      "how": "rent",
      "key": "amazon-rent",
      "name": "Amazon",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.509601d5-1802-4c61-b226-123984664307"
+     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.022f77c4-0343-4052-a4a0-64bebff9a9f3"
     }
    ],
    "year": 2024
@@ -3222,11 +3178,6 @@
      "d": "Included with Netflix.",
      "how": "inc",
      "svc": "Netflix"
-    },
-    {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
     }
    ],
    "title": "Orion and the Dark",
@@ -3237,12 +3188,6 @@
      "key": "netflix",
      "name": "Netflix",
      "url": "https://www.netflix.com/title/81476885"
-    },
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
     }
    ],
    "year": 2024
@@ -3288,7 +3233,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $2.99. Buy $6.99.",
+     "d": "Rent $2.99. Buy from $6.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3352,7 +3297,7 @@
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Roku. Not included.",
      "how": "ch",
      "svc": "Paramount+ Roku Premium Channel"
     },
@@ -3421,14 +3366,14 @@
      "svc": "Hulu"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
      "svc": "Hallmark+ channel on Prime"
     },
     {
-     "d": "Add-on channel. Not included with your services.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "Hallmark+ channel on Apple TV"
+     "svc": "Hallmark TV channel on Prime"
     }
    ],
    "title": "Holiday Ever After: A Disney World Wish Come True",
@@ -3484,7 +3429,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $14.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3546,11 +3491,6 @@
      "d": "Included with Netflix.",
      "how": "inc",
      "svc": "Netflix"
-    },
-    {
-     "d": "Included with Prime Video.",
-     "how": "inc",
-     "svc": "Prime Video"
     }
    ],
    "title": "Carmen Sandiego",
@@ -3561,12 +3501,6 @@
      "key": "netflix",
      "name": "Netflix",
      "url": "https://www.netflix.com/title/80167821"
-    },
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video",
-     "url": "https://www.amazon.com/gp/video/offers?tag=amazon-us-ft-20"
     }
    ],
    "year": 2019
@@ -3607,17 +3541,17 @@
    "seasons": 2,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Buy $26.98.",
+     "d": "Included with Netflix.",
+     "how": "inc",
+     "svc": "Netflix"
+    },
+    {
+     "d": "Buy $24.97.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3627,15 +3561,15 @@
    "watch": [
     {
      "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81936702"
-    },
-    {
-     "how": "inc",
      "key": "prime",
      "name": "Prime Video (Paramount+)",
      "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.84560c66-da6b-4b87-9222-26fb10a5d565"
+    },
+    {
+     "how": "inc",
+     "key": "netflix",
+     "name": "Netflix",
+     "url": "https://www.netflix.com/title/81936702"
     },
     {
      "how": "rent",
@@ -3687,7 +3621,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $3.99. Buy $11.99.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3699,7 +3638,7 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bcb73748-c729-f638-60b7-8f7279b92698"
+     "url": "https://play.hbomax.com/show/00ad6746-f3f0-4f6b-b8ea-0997f5880aa5?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -3753,10 +3692,15 @@
     {
      "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "Cinemax Amazon Channel"
+     "svc": "Cinemax channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3768,7 +3712,7 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.48a9f7ad-c807-de8a-e731-d98bb0ad3aff"
+     "url": "https://play.hbomax.com/show/e635aed5-3d47-48cc-87a8-98f0472d5218?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -3822,10 +3766,15 @@
     {
      "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "MGM+ Amazon Channel"
+     "svc": "MGM+ channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Add-on inside Roku. Not included.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy from $12.33.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -3884,24 +3833,13 @@
    "runtime": 92,
    "stream": [
     {
-     "d": "Subscription.",
-     "how": "sub",
-     "svc": "Peacock"
-    },
-    {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Kung Fu Panda",
    "watch": [
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/kung-fu-panda/66f8e4dc-4858-3fe3-bf85-71dcc918f52d"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -4026,17 +3964,17 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Subscription.",
-     "how": "sub",
-     "svc": "Peacock"
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "Cinemax channel on Prime"
     },
     {
      "d": "Add-on inside Prime Video. Not included with Prime.",
      "how": "ch",
-     "svc": "Cinemax Amazon Channel"
+     "svc": "HBO Max channel on Prime"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $5.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4047,13 +3985,7 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aaa9f745-36a7-14a5-440f-3cfc1ee8aa30"
-    },
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/despicable-me/7d9bb702-0fae-3bcb-a52a-50ef623e7251"
+     "url": "https://play.hbomax.com/show/6a368918-b971-4553-9c1e-4f64daf45fbf?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -4100,24 +4032,13 @@
    "runtime": 95,
    "stream": [
     {
-     "d": "Subscription.",
-     "how": "sub",
-     "svc": "Peacock"
-    },
-    {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Rent $3.99. Buy from $4.87.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Kung Fu Panda 3",
    "watch": [
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/kung-fu-panda-3/709f285b-714c-3b45-beed-f005a2ab4920"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -4163,29 +4084,23 @@
    "runtime": 122,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
-    },
-    {
      "d": "Included: Paramount+ channel in your Prime Video.",
      "how": "inc",
      "svc": "Paramount+ on Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy $4.99.",
+     "d": "Add-on inside Roku. Not included.",
+     "how": "ch",
+     "svc": "Paramount+ Roku Premium Channel"
+    },
+    {
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Sonic the Hedgehog 2",
    "watch": [
-    {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/81511780"
-    },
     {
      "how": "inc",
      "key": "prime",
@@ -4242,7 +4157,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $4.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4300,12 +4215,12 @@
    "runtime": 125,
    "stream": [
     {
-     "d": "Included with Netflix.",
-     "how": "inc",
-     "svc": "Netflix"
+     "d": "Needs a Peacock subscription (not one of yours).",
+     "how": "sub",
+     "svc": "Peacock"
     },
     {
-     "d": "Rent $3.99. Buy $7.99.",
+     "d": "Rent $3.99. Buy from $14.79.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4313,10 +4228,10 @@
    "title": "How to Train Your Dragon",
    "watch": [
     {
-     "how": "inc",
-     "key": "netflix",
-     "name": "Netflix",
-     "url": "https://www.netflix.com/title/83077834"
+     "how": "sub",
+     "key": "peacock",
+     "name": "Peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/how-to-train-your-dragon-2025/1d9728fe-b8b0-3902-a02b-f6a0f47a984d"
     },
     {
      "how": "rent",
@@ -4363,24 +4278,13 @@
    "runtime": 92,
    "stream": [
     {
-     "d": "Included with Hulu.",
-     "how": "inc",
-     "svc": "Hulu"
-    },
-    {
-     "d": "Rent $3.99. Buy $9.99.",
+     "d": "Rent $3.99. Buy from $9.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "Toy Story 2",
    "watch": [
-    {
-     "how": "inc",
-     "key": "hulu",
-     "name": "Hulu",
-     "url": "https://www.hulu.com/watch/55bb8618-baac-449e-9f63-f402f41371a2"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -4426,35 +4330,13 @@
    "runtime": 98,
    "stream": [
     {
-     "d": "Included: Paramount+ channel in your Prime Video.",
-     "how": "inc",
-     "svc": "Paramount+ on Prime Video"
-    },
-    {
-     "d": "Included with a Peacock subscription (not one of your services).",
-     "how": "sub",
-     "svc": "Peacock"
-    },
-    {
-     "d": "Rent $3.99. Buy from $7.99.",
+     "d": "Rent $3.99. Buy from $4.73.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
    ],
    "title": "How to Train Your Dragon",
    "watch": [
-    {
-     "how": "inc",
-     "key": "prime",
-     "name": "Prime Video (Paramount+)",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5c8e414d-7658-4c42-8b3f-a4d09477d097"
-    },
-    {
-     "how": "sub",
-     "key": "peacock",
-     "name": "Peacock",
-     "url": "https://www.peacocktv.com/watch/asset/movies/how-to-train-your-dragon-3d/a0fcb492-e8b6-3877-84b2-0e5798efc595"
-    },
     {
      "how": "rent",
      "key": "amazon-rent",
@@ -4505,7 +4387,7 @@
      "svc": "Hulu"
     },
     {
-     "d": "Rent $3.99. Buy $12.99.",
+     "d": "Rent $3.99. Buy from $12.91.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4568,7 +4450,7 @@
      "svc": "Prime Video"
     },
     {
-     "d": "Rent $4.99. Buy $7.99.",
+     "d": "Rent $5.99. Buy from $7.99.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4631,7 +4513,12 @@
      "svc": "HBO Max"
     },
     {
-     "d": "Rent $5.99. Buy $7.99.",
+     "d": "Add-on inside Prime Video. Not included with Prime.",
+     "how": "ch",
+     "svc": "HBO Max channel on Prime"
+    },
+    {
+     "d": "Rent $3.99. Buy from $2.12.",
      "how": "rent",
      "svc": "Amazon, Apple TV"
     }
@@ -4642,7 +4529,7 @@
      "how": "inc",
      "key": "hbo",
      "name": "HBO Max",
-     "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4c691b6e-f209-46d5-b5b1-c9801a4c3905"
+     "url": "https://play.hbomax.com/show/2f105508-af55-40fa-a2ce-59b021ce19bf?utm_source=universal_search"
     },
     {
      "how": "rent",
@@ -6577,5 +6464,5 @@
    "year": 2023
   }
  ],
- "updated": "2026-12-31T00:08:11Z"
+ "updated": "2027-01-01T16:10:58Z"
 }
